@@ -5,7 +5,8 @@
  git config --global user.user "Sebastian Gonzalez"
 
 * Bajar los archivos degitlab
- git remote add origin https://gitlab-networking.jusrionegro.gov.ar/sgonzalez/gitlab.git
+<pre style="color: silver; background: black;"> git remote add origin https://gitlab-networking.jusrionegro.gov.ar/sgonzalez/gitlab.git
+</pre>
 
 * Actualizar repositorio
  git add -A
